@@ -1,0 +1,9 @@
+project: savantenvs/gdsdecomp
+target: fuzz_txt_to_bin
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_txt_to_bin/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/out/fuzz_txt_to_bin
+    libfuzzer: true
+    timeout: 30

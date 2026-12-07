@@ -1,0 +1,9 @@
+project: savantenvs/gdsdecomp
+target: fuzz_pck_recover
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pck_recover/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/out/fuzz_pck_recover
+    libfuzzer: true
+    timeout: 30

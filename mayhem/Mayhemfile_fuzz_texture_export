@@ -1,0 +1,9 @@
+project: savantenvs/gdsdecomp
+target: fuzz_texture_export
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_texture_export/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/out/fuzz_texture_export
+    libfuzzer: true
+    timeout: 30
